@@ -185,3 +185,4 @@ function MarketData.GetByCategory(category)
 end
 
 return MarketData
+
